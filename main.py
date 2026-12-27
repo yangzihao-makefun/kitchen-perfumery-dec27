@@ -35,3 +35,8 @@ target.parent.mkdir(parents=True, exist_ok=True)
 target.write_text(recipe + "\n", encoding="utf-8")
 
 print(recipe)
+
+# Revision note: the first draft used equal coffee and vanilla,
+# which read like a sweetened drink. Cutting the vanilla below
+# the coffee and adding benzoin as the bridge kept the gourmand
+# warmth while letting the bitter roast stay in charge.
